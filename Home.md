@@ -6,6 +6,7 @@ Links
   Studying null and time-like geodesics in the classroom  
   European Journal of Physics 32, 747-759 (2011)  
   DOI: [10.1088/0143-0807/32/3/011](http://dx.doi.org/10.1088/0143-0807/32/3/011)  
+  Preprint: [arXiv:1105.0109v1](http://xxx.lanl.gov/abs/1105.0109v1)  
 
 * T. Müller, F. Grave  
   GeodesicViewer - A tool for exploring geodesics in the theory of relativity  
